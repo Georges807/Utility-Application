@@ -1,0 +1,299 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Psych\\OneDrive\\Cegep 8\\20230725013130_Georges_-_Object_Oriented_ProjectFinalProject\\Georges - Object Oriented Project\\Object Oriented Project S2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{945596F9-6862-4926-8978-84A83374278B}|Object Oriented Project S2.csproj|C:\\Users\\Psych\\OneDrive\\Cegep 8\\20230725013130_Georges_-_Object_Oriented_ProjectFinalProject\\Georges - Object Oriented Project\\Object Oriented Project S2\\ip4-validator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{945596F9-6862-4926-8978-84A83374278B}|Object Oriented Project S2.csproj|solutionrelative:ip4-validator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{945596F9-6862-4926-8978-84A83374278B}|Object Oriented Project S2.csproj|C:\\Users\\Psych\\OneDrive\\Cegep 8\\20230725013130_Georges_-_Object_Oriented_ProjectFinalProject\\Georges - Object Oriented Project\\Object Oriented Project S2\\ip4-validator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{945596F9-6862-4926-8978-84A83374278B}|Object Oriented Project S2.csproj|solutionrelative:ip4-validator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{945596F9-6862-4926-8978-84A83374278B}|Object Oriented Project S2.csproj|c:\\users\\psych\\onedrive\\cegep 8\\20230725013130_georges_-_object_oriented_projectfinalproject\\georges - object oriented project\\object oriented project s2\\frmmax.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{945596F9-6862-4926-8978-84A83374278B}|Object Oriented Project S2.csproj|solutionrelative:frmmax.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{945596F9-6862-4926-8978-84A83374278B}|Object Oriented Project S2.csproj|C:\\Users\\Psych\\OneDrive\\Cegep 8\\20230725013130_Georges_-_Object_Oriented_ProjectFinalProject\\Georges - Object Oriented Project\\Object Oriented Project S2\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{945596F9-6862-4926-8978-84A83374278B}|Object Oriented Project S2.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{945596F9-6862-4926-8978-84A83374278B}|Object Oriented Project S2.csproj|C:\\Users\\Psych\\OneDrive\\Cegep 8\\20230725013130_Georges_-_Object_Oriented_ProjectFinalProject\\Georges - Object Oriented Project\\Object Oriented Project S2\\simple calculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{945596F9-6862-4926-8978-84A83374278B}|Object Oriented Project S2.csproj|solutionrelative:simple calculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{945596F9-6862-4926-8978-84A83374278B}|Object Oriented Project S2.csproj|C:\\Users\\Psych\\OneDrive\\Cegep 8\\20230725013130_Georges_-_Object_Oriented_ProjectFinalProject\\Georges - Object Oriented Project\\Object Oriented Project S2\\simple calculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{945596F9-6862-4926-8978-84A83374278B}|Object Oriented Project S2.csproj|solutionrelative:simple calculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{945596F9-6862-4926-8978-84A83374278B}|Object Oriented Project S2.csproj|C:\\Users\\Psych\\OneDrive\\Cegep 8\\20230725013130_Georges_-_Object_Oriented_ProjectFinalProject\\Georges - Object Oriented Project\\Object Oriented Project S2\\calculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{945596F9-6862-4926-8978-84A83374278B}|Object Oriented Project S2.csproj|solutionrelative:calculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{945596F9-6862-4926-8978-84A83374278B}|Object Oriented Project S2.csproj|C:\\Users\\Psych\\OneDrive\\Cegep 8\\20230725013130_Georges_-_Object_Oriented_ProjectFinalProject\\Georges - Object Oriented Project\\Object Oriented Project S2\\frmmax.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{945596F9-6862-4926-8978-84A83374278B}|Object Oriented Project S2.csproj|solutionrelative:frmmax.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{945596F9-6862-4926-8978-84A83374278B}|Object Oriented Project S2.csproj|C:\\Users\\Psych\\OneDrive\\Cegep 8\\20230725013130_Georges_-_Object_Oriented_ProjectFinalProject\\Georges - Object Oriented Project\\Object Oriented Project S2\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{945596F9-6862-4926-8978-84A83374278B}|Object Oriented Project S2.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{945596F9-6862-4926-8978-84A83374278B}|Object Oriented Project S2.csproj|C:\\Users\\Psych\\OneDrive\\Cegep 8\\20230725013130_Georges_-_Object_Oriented_ProjectFinalProject\\Georges - Object Oriented Project\\Object Oriented Project S2\\temperature conversion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{945596F9-6862-4926-8978-84A83374278B}|Object Oriented Project S2.csproj|solutionrelative:temperature conversion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{945596F9-6862-4926-8978-84A83374278B}|Object Oriented Project S2.csproj|C:\\Users\\Psych\\OneDrive\\Cegep 8\\20230725013130_Georges_-_Object_Oriented_ProjectFinalProject\\Georges - Object Oriented Project\\Object Oriented Project S2\\temperature app.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{945596F9-6862-4926-8978-84A83374278B}|Object Oriented Project S2.csproj|solutionrelative:temperature app.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{945596F9-6862-4926-8978-84A83374278B}|Object Oriented Project S2.csproj|C:\\Users\\Psych\\OneDrive\\Cegep 8\\20230725013130_Georges_-_Object_Oriented_ProjectFinalProject\\Georges - Object Oriented Project\\Object Oriented Project S2\\temperature app.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{945596F9-6862-4926-8978-84A83374278B}|Object Oriented Project S2.csproj|solutionrelative:temperature app.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{945596F9-6862-4926-8978-84A83374278B}|Object Oriented Project S2.csproj|C:\\Users\\Psych\\OneDrive\\Cegep 8\\20230725013130_Georges_-_Object_Oriented_ProjectFinalProject\\Georges - Object Oriented Project\\Object Oriented Project S2\\money exchange.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{945596F9-6862-4926-8978-84A83374278B}|Object Oriented Project S2.csproj|solutionrelative:money exchange.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{945596F9-6862-4926-8978-84A83374278B}|Object Oriented Project S2.csproj|C:\\Users\\Psych\\OneDrive\\Cegep 8\\20230725013130_Georges_-_Object_Oriented_ProjectFinalProject\\Georges - Object Oriented Project\\Object Oriented Project S2\\money exchange.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{945596F9-6862-4926-8978-84A83374278B}|Object Oriented Project S2.csproj|solutionrelative:money exchange.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{945596F9-6862-4926-8978-84A83374278B}|Object Oriented Project S2.csproj|C:\\Users\\Psych\\OneDrive\\Cegep 8\\20230725013130_Georges_-_Object_Oriented_ProjectFinalProject\\Georges - Object Oriented Project\\Object Oriented Project S2\\frm649.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{945596F9-6862-4926-8978-84A83374278B}|Object Oriented Project S2.csproj|solutionrelative:frm649.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{945596F9-6862-4926-8978-84A83374278B}|Object Oriented Project S2.csproj|C:\\Users\\Psych\\OneDrive\\Cegep 8\\20230725013130_Georges_-_Object_Oriented_ProjectFinalProject\\Georges - Object Oriented Project\\Object Oriented Project S2\\frm649.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{945596F9-6862-4926-8978-84A83374278B}|Object Oriented Project S2.csproj|solutionrelative:frm649.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{945596F9-6862-4926-8978-84A83374278B}|Object Oriented Project S2.csproj|C:\\Users\\Psych\\OneDrive\\Cegep 8\\20230725013130_Georges_-_Object_Oriented_ProjectFinalProject\\Georges - Object Oriented Project\\Object Oriented Project S2\\temperature conversion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{945596F9-6862-4926-8978-84A83374278B}|Object Oriented Project S2.csproj|solutionrelative:temperature conversion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{26341fe2-71dd-46fd-bb1b-2e51a92a0d64}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Simple Calculator.cs",
+              "DocumentMoniker": "C:\\Users\\Psych\\OneDrive\\Cegep 8\\20230725013130_Georges_-_Object_Oriented_ProjectFinalProject\\Georges - Object Oriented Project\\Object Oriented Project S2\\Simple Calculator.cs",
+              "RelativeDocumentMoniker": "Simple Calculator.cs",
+              "ToolTip": "C:\\Users\\Psych\\OneDrive\\Cegep 8\\20230725013130_Georges_-_Object_Oriented_ProjectFinalProject\\Georges - Object Oriented Project\\Object Oriented Project S2\\Simple Calculator.cs",
+              "RelativeToolTip": "Simple Calculator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADcBAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-06T23:19:04.981Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Calculator.cs",
+              "DocumentMoniker": "C:\\Users\\Psych\\OneDrive\\Cegep 8\\20230725013130_Georges_-_Object_Oriented_ProjectFinalProject\\Georges - Object Oriented Project\\Object Oriented Project S2\\Calculator.cs",
+              "RelativeDocumentMoniker": "Calculator.cs",
+              "ToolTip": "C:\\Users\\Psych\\OneDrive\\Cegep 8\\20230725013130_Georges_-_Object_Oriented_ProjectFinalProject\\Georges - Object Oriented Project\\Object Oriented Project S2\\Calculator.cs",
+              "RelativeToolTip": "Calculator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-06T23:19:05.097Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "IP4-Validator.cs",
+              "DocumentMoniker": "C:\\Users\\Psych\\OneDrive\\Cegep 8\\20230725013130_Georges_-_Object_Oriented_ProjectFinalProject\\Georges - Object Oriented Project\\Object Oriented Project S2\\IP4-Validator.cs",
+              "RelativeDocumentMoniker": "IP4-Validator.cs",
+              "ToolTip": "C:\\Users\\Psych\\OneDrive\\Cegep 8\\20230725013130_Georges_-_Object_Oriented_ProjectFinalProject\\Georges - Object Oriented Project\\Object Oriented Project S2\\IP4-Validator.cs",
+              "RelativeToolTip": "IP4-Validator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACoAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-06T23:19:05.097Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "IP4-Validator.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Psych\\OneDrive\\Cegep 8\\20230725013130_Georges_-_Object_Oriented_ProjectFinalProject\\Georges - Object Oriented Project\\Object Oriented Project S2\\IP4-Validator.cs",
+              "RelativeDocumentMoniker": "IP4-Validator.cs",
+              "ToolTip": "C:\\Users\\Psych\\OneDrive\\Cegep 8\\20230725013130_Georges_-_Object_Oriented_ProjectFinalProject\\Georges - Object Oriented Project\\Object Oriented Project S2\\IP4-Validator.cs [Design]",
+              "RelativeToolTip": "IP4-Validator.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-06T23:19:05.097Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Simple Calculator.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Psych\\OneDrive\\Cegep 8\\20230725013130_Georges_-_Object_Oriented_ProjectFinalProject\\Georges - Object Oriented Project\\Object Oriented Project S2\\Simple Calculator.cs",
+              "RelativeDocumentMoniker": "Simple Calculator.cs",
+              "ToolTip": "C:\\Users\\Psych\\OneDrive\\Cegep 8\\20230725013130_Georges_-_Object_Oriented_ProjectFinalProject\\Georges - Object Oriented Project\\Object Oriented Project S2\\Simple Calculator.cs [Design]",
+              "RelativeToolTip": "Simple Calculator.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-06T23:19:05.097Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\Psych\\OneDrive\\Cegep 8\\20230725013130_Georges_-_Object_Oriented_ProjectFinalProject\\Georges - Object Oriented Project\\Object Oriented Project S2\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "C:\\Users\\Psych\\OneDrive\\Cegep 8\\20230725013130_Georges_-_Object_Oriented_ProjectFinalProject\\Georges - Object Oriented Project\\Object Oriented Project S2\\Form1.cs",
+              "RelativeToolTip": "Form1.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAuwCUAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-06T23:19:05.097Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "frmMax.cs",
+              "DocumentMoniker": "C:\\Users\\Psych\\OneDrive\\Cegep 8\\20230725013130_Georges_-_Object_Oriented_ProjectFinalProject\\Georges - Object Oriented Project\\Object Oriented Project S2\\frmMax.cs",
+              "RelativeDocumentMoniker": "frmMax.cs",
+              "ToolTip": "C:\\Users\\Psych\\OneDrive\\Cegep 8\\20230725013130_Georges_-_Object_Oriented_ProjectFinalProject\\Georges - Object Oriented Project\\Object Oriented Project S2\\frmMax.cs",
+              "RelativeToolTip": "frmMax.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFwAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-06T23:19:05.097Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "frmMax.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Psych\\OneDrive\\Cegep 8\\20230725013130_Georges_-_Object_Oriented_ProjectFinalProject\\Georges - Object Oriented Project\\Object Oriented Project S2\\frmMax.cs",
+              "RelativeDocumentMoniker": "frmMax.cs",
+              "ToolTip": "C:\\Users\\Psych\\OneDrive\\Cegep 8\\20230725013130_Georges_-_Object_Oriented_ProjectFinalProject\\Georges - Object Oriented Project\\Object Oriented Project S2\\frmMax.cs [Design]",
+              "RelativeToolTip": "frmMax.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-06T23:19:05.106Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Psych\\OneDrive\\Cegep 8\\20230725013130_Georges_-_Object_Oriented_ProjectFinalProject\\Georges - Object Oriented Project\\Object Oriented Project S2\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "C:\\Users\\Psych\\OneDrive\\Cegep 8\\20230725013130_Georges_-_Object_Oriented_ProjectFinalProject\\Georges - Object Oriented Project\\Object Oriented Project S2\\Form1.cs [Design]",
+              "RelativeToolTip": "Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-06T23:19:05.106Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Temperature App.cs",
+              "DocumentMoniker": "C:\\Users\\Psych\\OneDrive\\Cegep 8\\20230725013130_Georges_-_Object_Oriented_ProjectFinalProject\\Georges - Object Oriented Project\\Object Oriented Project S2\\Temperature App.cs",
+              "RelativeDocumentMoniker": "Temperature App.cs",
+              "ToolTip": "C:\\Users\\Psych\\OneDrive\\Cegep 8\\20230725013130_Georges_-_Object_Oriented_ProjectFinalProject\\Georges - Object Oriented Project\\Object Oriented Project S2\\Temperature App.cs",
+              "RelativeToolTip": "Temperature App.cs",
+              "ViewState": "AQIAACoAAAAAAAAAAAAYwI4AAAAzAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2026-02-06T23:19:05.106Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Temperature App.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Psych\\OneDrive\\Cegep 8\\20230725013130_Georges_-_Object_Oriented_ProjectFinalProject\\Georges - Object Oriented Project\\Object Oriented Project S2\\Temperature App.cs",
+              "RelativeDocumentMoniker": "Temperature App.cs",
+              "ToolTip": "C:\\Users\\Psych\\OneDrive\\cegep 2\\Georges - Object Oriented Project\\Object Oriented Project S2\\Temperature App.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\cegep 2\\Georges - Object Oriented Project\\Object Oriented Project S2\\Temperature App.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2026-02-06T23:19:05.106Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Temperature Conversion.cs",
+              "DocumentMoniker": "C:\\Users\\Psych\\OneDrive\\Cegep 8\\20230725013130_Georges_-_Object_Oriented_ProjectFinalProject\\Georges - Object Oriented Project\\Object Oriented Project S2\\Temperature Conversion.cs",
+              "RelativeDocumentMoniker": "Temperature Conversion.cs",
+              "ToolTip": "C:\\Users\\Psych\\OneDrive\\Cegep 8\\20230725013130_Georges_-_Object_Oriented_ProjectFinalProject\\Georges - Object Oriented Project\\Object Oriented Project S2\\Temperature Conversion.cs",
+              "RelativeToolTip": "Temperature Conversion.cs",
+              "ViewState": "AQIAAEEAAAAAAAAAAAAgwJEAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2026-02-06T23:19:05.106Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "frm649.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Psych\\OneDrive\\Cegep 8\\20230725013130_Georges_-_Object_Oriented_ProjectFinalProject\\Georges - Object Oriented Project\\Object Oriented Project S2\\frm649.cs",
+              "RelativeDocumentMoniker": "frm649.cs",
+              "ToolTip": "C:\\Users\\Psych\\OneDrive\\cegep 2\\Georges - Object Oriented Project\\Object Oriented Project S2\\frm649.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\cegep 2\\Georges - Object Oriented Project\\Object Oriented Project S2\\frm649.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2026-02-06T23:19:05.106Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "frm649.cs",
+              "DocumentMoniker": "C:\\Users\\Psych\\OneDrive\\Cegep 8\\20230725013130_Georges_-_Object_Oriented_ProjectFinalProject\\Georges - Object Oriented Project\\Object Oriented Project S2\\frm649.cs",
+              "RelativeDocumentMoniker": "frm649.cs",
+              "ToolTip": "C:\\Users\\Psych\\OneDrive\\Cegep 8\\20230725013130_Georges_-_Object_Oriented_ProjectFinalProject\\Georges - Object Oriented Project\\Object Oriented Project S2\\frm649.cs",
+              "RelativeToolTip": "frm649.cs",
+              "ViewState": "AQIAAL8AAAAAAAAAAAAgwAwAAAARAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2026-02-06T23:19:05.106Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Money Exchange.cs",
+              "DocumentMoniker": "C:\\Users\\Psych\\OneDrive\\Cegep 8\\20230725013130_Georges_-_Object_Oriented_ProjectFinalProject\\Georges - Object Oriented Project\\Object Oriented Project S2\\Money Exchange.cs",
+              "RelativeDocumentMoniker": "Money Exchange.cs",
+              "ToolTip": "C:\\Users\\Psych\\OneDrive\\Cegep 8\\20230725013130_Georges_-_Object_Oriented_ProjectFinalProject\\Georges - Object Oriented Project\\Object Oriented Project S2\\Money Exchange.cs",
+              "RelativeToolTip": "Money Exchange.cs",
+              "ViewState": "AQIAACEAAAAAAAAAAAAswA4CAABLAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2026-02-06T23:19:05.106Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Money Exchange.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Psych\\OneDrive\\Cegep 8\\20230725013130_Georges_-_Object_Oriented_ProjectFinalProject\\Georges - Object Oriented Project\\Object Oriented Project S2\\Money Exchange.cs",
+              "RelativeDocumentMoniker": "Money Exchange.cs",
+              "ToolTip": "C:\\Users\\Psych\\OneDrive\\cegep 2\\Georges - Object Oriented Project\\Object Oriented Project S2\\Money Exchange.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\cegep 2\\Georges - Object Oriented Project\\Object Oriented Project S2\\Money Exchange.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2026-02-06T23:19:05.106Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Temperature Conversion.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Psych\\OneDrive\\Cegep 8\\20230725013130_Georges_-_Object_Oriented_ProjectFinalProject\\Georges - Object Oriented Project\\Object Oriented Project S2\\Temperature Conversion.cs",
+              "RelativeDocumentMoniker": "Temperature Conversion.cs",
+              "ToolTip": "C:\\Users\\Psych\\OneDrive\\cegep 2\\Georges - Object Oriented Project\\Object Oriented Project S2\\Temperature Conversion.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\cegep 2\\Georges - Object Oriented Project\\Object Oriented Project S2\\Temperature Conversion.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2026-02-06T23:19:05.106Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

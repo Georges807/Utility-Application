@@ -1,0 +1,190 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{945596F9-6862-4926-8978-84A83374278B}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>Object_Oriented_Project_S2</RootNamespace>
+    <AssemblyName>Object Oriented Project S2</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Calculator.cs" />
+    <Compile Include="Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form1.Designer.cs">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frm649.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frm649.Designer.cs">
+      <DependentUpon>frm649.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmMax.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmMax.Designer.cs">
+      <DependentUpon>frmMax.cs</DependentUpon>
+    </Compile>
+    <Compile Include="IP4-Validator.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="IP4-Validator.Designer.cs">
+      <DependentUpon>IP4-Validator.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Money Exchange.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Money Exchange.Designer.cs">
+      <DependentUpon>Money Exchange.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Simple Calculator.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Simple Calculator.Designer.cs">
+      <DependentUpon>Simple Calculator.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Temperature App.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Temperature App.Designer.cs">
+      <DependentUpon>Temperature App.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Temperature Conversion.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Temperature Conversion.Designer.cs">
+      <DependentUpon>Temperature Conversion.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="Form1.resx">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frm649.resx">
+      <DependentUpon>frm649.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmMax.resx">
+      <DependentUpon>frmMax.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="IP4-Validator.resx">
+      <DependentUpon>IP4-Validator.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Money Exchange.resx">
+      <DependentUpon>Money Exchange.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <EmbeddedResource Include="Simple Calculator.resx">
+      <DependentUpon>Simple Calculator.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Temperature App.resx">
+      <DependentUpon>Temperature App.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Temperature Conversion.resx">
+      <DependentUpon>Temperature Conversion.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\MaxLogo.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\LottoMax.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Lotto649.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\649logo.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\moneyConvert.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\tempConvert.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Calculator.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\ip4.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\cad.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\usa.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\euro.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\gpd.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\istockphoto-1207252979-612x612.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\6097604-russian-ruble-sign-of-russian-money-flag-of.jpg" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
